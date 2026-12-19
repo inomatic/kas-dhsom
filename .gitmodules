@@ -1,0 +1,3 @@
+[submodule "kas-dhcom-inomatic"]
+	path = kas-dhcom-inomatic
+	url = https://git.inomatic.de/alex-brickwedde/kas-dhcom-inomatic

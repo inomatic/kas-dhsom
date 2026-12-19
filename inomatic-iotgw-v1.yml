@@ -2,6 +2,6 @@ header:
   version: 14
   includes:
     - include/common-meta-dhsom-stm32-bsp.yml
-    - ../inomatic.yml
+    - kas-dhsom-inomatic/inomatic.yml
 
 machine: inomatic-iotgw-v1
