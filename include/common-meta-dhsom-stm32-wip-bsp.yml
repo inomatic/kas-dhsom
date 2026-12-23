@@ -26,6 +26,8 @@ repos:
 
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
+    branch: scarthgap
+    commit: 7ed4330bcf1ecd4aa34bfbe1fd7079381b62b1e7
     layers:
       meta-oe:
       meta-python:
