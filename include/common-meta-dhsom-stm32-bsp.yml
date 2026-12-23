@@ -23,6 +23,7 @@ repos:
   meta-mainline-common:
     url: https://codeberg.org/marekv/meta-mainline-common.git
     branch: main
+    commit: b936e373e936b50af64437d5f737f02e184b908f
 
   meta-dhsom-stm32-bsp:
     url: https://github.com/dh-electronics/meta-dhsom-stm32-bsp.git
